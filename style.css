@@ -12,7 +12,7 @@
 }
 
 * {box-sizing: border-box}
-html,body{height:100%}
+html,body{height:100%; overflow-x:hidden; overflow-y:auto; }
 body{
   margin:0;
   background: linear-gradient(180deg,#071025 0%, #081126 50%, #071025 100%);
@@ -28,7 +28,7 @@ body{
   width: calc(100% - 40px);
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 40px 20px;
+  /* padding: 40px 20px; */
 }
 
 /* Header */
